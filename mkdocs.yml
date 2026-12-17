@@ -1,0 +1,9 @@
+site_name: Mixbeatly User Guide
+site_url: https://mixbeatly.readthedocs.io/
+site_description: How to use Mixbeatly, free music and audio tools that run in your browser.
+repo_url: https://github.com/mixbeatly/mixbeatly-docs
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Troubleshooting: troubleshooting.md
