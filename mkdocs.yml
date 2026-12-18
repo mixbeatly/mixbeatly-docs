@@ -6,4 +6,6 @@ theme:
   name: readthedocs
 nav:
   - Home: index.md
+  - Tempo cheat sheet: tempo-cheat-sheet.md
+  - Fix a quiet recording: fix-a-quiet-recording.md
   - Troubleshooting: troubleshooting.md
